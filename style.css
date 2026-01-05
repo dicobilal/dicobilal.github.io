@@ -1,0 +1,72 @@
+body {
+    font-family: Tahoma, Arial;
+    margin: 0;
+    background: #f5f0ea;
+    color: #333;
+}
+
+header {
+    background: #5a3e2b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    background: #3b2a1a;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    background: white;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #5a3e2b;
+}
+
+.product {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+.product a {
+    display: inline-block;
+    background: #5a3e2b;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+footer {
+    background: #3b2a1a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: #25d366;
+    color: white;
+    font-size: 30px;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+}
